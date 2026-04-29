@@ -1,0 +1,72 @@
+:root{
+    --primary: #6C63FF;
+    --primary-dark: #5A54E8;
+
+    --bg-main: #F5F6FA;
+    --bg-card: #FFFFFF;
+
+    --text-main: #1F1F1F;
+    --text-secondary: #6B7280;
+
+    --border: #E5E7EB;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body{
+    background-color: var(--bg-main);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+.contenedor-principal{
+    border: 1px solid red;
+    width: 130vh;
+    height: 90vh;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+}
+
+.bienvenida{
+    display: flex;
+    justify-content: center;
+    padding-top: 15vh;
+    grid-column: 1/4;
+    background-image: url(fondo-bienvenida.png);
+    background-size: cover;
+}
+
+.bienvenida .bienvenida-content{
+    text-align: center;
+}
+
+.bienvenida .bienvenida-content img{
+    width: 200px;    
+}
+
+.bienvenida .bienvenida-content h2{
+    margin: 15px;
+}
+
+.bienvenida .bienvenida-content h2, p{
+    color: white;
+}
+
+.bienvenida .bienvenida-content i{
+    font-size: 70px;
+}
+
+
+.login{
+    grid-column: 4/-1;
+}
+
