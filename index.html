@@ -20,8 +20,11 @@
 
                     <img src="candado-bienvenida.png" alt="">
                     <h2>Bienvenido de vuelta</h2>
-                    <p>Inicia sesión para continuar</p>
-                    <p>accediendo a tu cuenta</p>
+
+                    <div class="info-bienvenida">
+                        <p>Inicia sesión para continuar</p>
+                        <p>accediendo a tu cuenta</p>
+                    </div>
 
                 </div>
 
@@ -33,31 +36,49 @@
                     <p>Ingresa tus credenciales para acceder</p>
 
                     <div class="entrada-datos">
-                        <label>
-                            Correo electrónico:
-                            <input type="email" name="correo">
+                        <label class="email-password">
+                            <h3>Correo electrónico</h3> <br>
+
+                            <div class="logo-input">
+                                <span><i class="fa-regular fa-envelope"></i></span>
+                                <input type="email" name="correo" placeholder="ejemplo@correo.com"><br>
+                            </div>
+
                         </label>
 
-                        <label for="">
-                            Contraseña:
-                            <input type="password" name="contraseña">
+                        <label class="email-password">
+                            <h3>Contraseña</h3> <br>
+                            <div class="logo-input">
+                            <span><i class="fa-solid fa-lock"></i></span>
+                            <input type="password" name="contraseña" placeholder="*************">
+                            </div>
                         </label>
+                    
 
-                        <div class="login-bottom">
-                            <label for="">
-                                <input type="checkbox"> Recordarme
-                            </label>
+                        <div class="login-buttom">
+                            <div class="checkbox">
+                                <label>
+                                    <input type="checkbox"> 
+                                </label>
+                                <p>Recordarme</p>
+                            </div>
 
-                            <a href="">¿Olvidaste tu contraseña?</a>
+                            <a href="#">¿Olvidaste tu contraseña?</a>
+                             
+                        </div>
+                       <button>Iniciar sesión</button>
+                    </div>
+
+                        <div class="division"><span>o</span></div>
+
+                        <div class="google-btn">
+                            <a href="https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fmail.google.com%2Fmail&ec=GAlAFw&hl=es-419&service=mail&flowName=GlifWebSignIn&flowEntry=AddSession&dsh=S-1358819749%3A1777579027481645" target="_blank"><button><img src="logo-google.png"><p>Continuar con Google</p></button></a>
                         </div>
 
-                        <button>Iniciar sesión</button>
+                        <footer>
+                            <p>¿No tienes una cuenta?</p><a href="#">Regístrate aquí</a>
+                        </footer>
 
-                        <div class="divicion"><span>o</span></div>
-
-                        <button><img src="logo-google.png" alt="">Continuar con Google</button>
-
-                    </div>
                 </div>
             </div>
 

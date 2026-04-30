@@ -9,6 +9,8 @@
     --text-secondary: #6B7280;
 
     --border: #E5E7EB;
+
+    --transition: all .3s ease;
 }
 
 *{
@@ -29,7 +31,6 @@ main{
 }
 
 .contenedor-principal{
-    border: 1px solid red;
     width: 130vh;
     height: 90vh;
     display: grid;
@@ -40,9 +41,11 @@ main{
     display: flex;
     justify-content: center;
     padding-top: 15vh;
+    border-radius: 15px 0 0 15px;
     grid-column: 1/4;
     background-image: url(fondo-bienvenida.png);
     background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .bienvenida .bienvenida-content{
@@ -54,19 +57,188 @@ main{
 }
 
 .bienvenida .bienvenida-content h2{
-    margin: 15px;
+    margin-bottom: 20px;
 }
 
-.bienvenida .bienvenida-content h2, p{
+.bienvenida .bienvenida-content{
     color: white;
 }
 
-.bienvenida .bienvenida-content i{
-    font-size: 70px;
+.bienvenida .info-bienvenida{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 5vh;
 }
 
 
 .login{
     grid-column: 4/-1;
+    flex-direction: column;
+    border-radius: 0 15px 15px 0;
+    background-color: var(--bg-card);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
+.login .login-content h2{
+    margin-bottom: 15px;
+    margin-top: 70px;
+    font-size: 35px;
+    color: var(--text-main);
+}
+
+.login .login-content p{
+    color: var(--text-secondary);
+}
+
+.login .login-content a{
+    color: var(--primary);
+}
+
+.login .entrada-datos{
+    height: 45vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.login .entrada-datos label{
+    margin-bottom: 10px;
+}
+
+.login .entrada-datos .email-password input{
+    width: 50vh;
+    height: inherit;
+    padding: 10px;
+    border-radius: 0 5px 5px 0;
+    border: 1px solid var(--border); 
+}
+
+.login .entrada-datos .email-password span{
+    display: flex;
+    border: 1px solid var(--border);
+    border-radius: 0;
+    height: inherit;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px 0 0 5px;
+    color: var(--text-secondary);
+}
+
+.login .entrada-datos .logo-input{
+    display: flex;
+    align-items: center;
+    height: 50px;
+    justify-content: center;
+}
+
+.login .entrada-datos .email-password h3{
+    display: flex;
+    justify-content: start;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+.login-buttom{
+    display: flex;
+    justify-content: space-between;
+    width: 50vh;
+}
+
+.login-buttom .checkbox{
+    display: flex;
+}
+
+.login-buttom .checkbox label{
+    margin-right: 10px;
+}
+
+.login .login-content .entrada-datos button{
+    width: 50vh;
+    height: 6vh;
+    margin-top: 50px;
+    border: none;
+    background-color: var(--primary-dark);
+    border-radius: 5px;
+    color: var(--bg-main);
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.login .login-content .entrada-datos button:hover{
+    background-color: var(--primary);
+    transition: var(--transition);
+}
+
+.login .login-content .division{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: 20px 20px 20px 20px;
+    
+}
+
+.division::before, .division::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--text-secondary);
+}
+
+.login .login-content .division span{
+    margin: 0 10px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.google-btn{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    margin-top: 50px;
+}
+
+.google-btn button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50vh;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    height: 6vh;
+    transition: var(--transition);
+}
+
+.google-btn a{
+    text-decoration: none;
+}
+
+.google-btn button:hover{
+    cursor: pointer;
+    background-color: var(--bg-card);
+    transition: var(--transition);
+}
+
+.login-content button img{
+    width: 25px;
+}
+
+.login-content button p{
+    margin-left: 10px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
