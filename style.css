@@ -34,7 +34,7 @@ main{
     width: 130vh;
     height: 90vh;
     display: grid;
-    grid-template-columns: repeat(10, 1fr);
+    grid-template-columns: 30% 70%;
 }
 
 .bienvenida{
@@ -42,7 +42,7 @@ main{
     justify-content: center;
     padding-top: 15vh;
     border-radius: 15px 0 0 15px;
-    grid-column: 1/4;
+    /* grid-column: 1/4; */
     background-image: url(fondo-bienvenida.png);
     background-size: cover;
     font-family: Arial, Helvetica, sans-serif;
@@ -75,7 +75,7 @@ main{
 
 
 .login{
-    grid-column: 4/-1;
+    /* grid-column: 4/-1; */
     flex-direction: column;
     border-radius: 0 15px 15px 0;
     background-color: var(--bg-card);
@@ -241,4 +241,126 @@ footer{
     display: flex;
     justify-content: center;
     gap: 10px;
+}
+
+
+/*celulares*/
+@media(max-width: 767px){
+    .contenedor-principal{
+        grid-template-columns: 1fr;
+    }
+
+    .bienvenida{
+        border-radius: 0 0 15px 15px;
+        padding-top: 2vh;
+        padding-bottom: 20vh;
+        background-position: center;
+    }
+
+    .bienvenida .bienvenida-content img{
+        width: 180px;
+    }
+
+    .bienvenida .bienvenida-content h2{ 
+        margin-top: 0;
+    }
+
+    .entrada-datos{
+        margin-top: 50px;
+    }
+
+    .login .login-content .entrada-datos button{
+        width: 46vh;
+    }
+
+    .login .login-content .email-password h3{
+        font-size: 15px;
+    }
+
+    .login .entrada-datos .email-password input{
+        width: 40vh;
+    }
+
+    .login-buttom{
+        padding: 0 15px 0 15px;
+    }
+
+    .login-buttom .checkbox p{
+        font-size: 13px;
+    }
+
+    .login-buttom a{
+        font-size: 13px;
+    }
+
+    .google-btn button{
+        width: 46vh;
+    }
+
+    footer{
+        margin-bottom: 30px;
+    }
+
+}
+
+
+/*tablets*/
+@media(min-width: 768px) and (max-width: 1023px){
+    .bienvenida-content h2{
+        font-size: 23px;
+    }
+
+    .bienvenida-content p{
+        font-size: 16px;
+    }
+
+    .login .entrada-datos .email-password h3{
+        font-size: 15px;
+    }
+
+    .login .entrada-datos .email-password input{
+        width: 40vh;
+    }
+
+    .login .entrada-datos .login-buttom{
+        width: 40vh;
+    }
+
+    .login .login-content .entrada-datos button{
+        width: 45vh;
+        height: 50px;
+    }
+
+    .google-btn button{
+        width: 45vh;
+        height: 50px;
+    }
+}
+
+/*portatiles*/
+
+@media (min-width: 1024px){
+    .login .entrada-datos .login-buttom p{
+        font-size: 14px;
+    }
+
+    .login .entrada-datos .login-buttom a{
+        font-size: 14px;
+    }
+
+    .login .login-content .entrada-datos button{
+        margin-top: 15px;
+        height: 40px;
+        width: 47vh;
+    }
+
+    .google-btn button{
+        height: 40px;
+        width: 47vh;
+    }
+
+    footer{
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
 }
